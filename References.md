@@ -8,6 +8,7 @@ https://www.youtube.com/watch?v=IHZwWFHWa-w
 Pytorch
 ---------------------------------
 https://www.youtube.com/watch?v=_H3aw6wkCv0 
+https://pytorch.org/tutorials/
 
 A texbook with code
 ---------------------------------
