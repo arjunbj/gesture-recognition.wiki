@@ -7,11 +7,16 @@ https://www.youtube.com/watch?v=IHZwWFHWa-w
 
 Pytorch
 ---------------------------------
-https://www.youtube.com/watch?v=_H3aw6wkCv0 
----------------------------------
-https://pytorch.org/tutorials/
----------------------------------
+1. https://www.youtube.com/watch?v=_H3aw6wkCv0 ********
+2. https://pytorch.org/tutorials/
+
 The problem with the video above is that the speaker assumes his audience have prior experience in NN with frameworks such as Keras, which is not true in our case. However, the tutorial in pytorch starts from basic. Nevertheless, they have assumed numpy is known to the users. Since numpy (analogous to array in C) is intuitive, we can perhaps continue with the tutorial. *At the end of each page of tutorial, they have provided downloadable jupyter notebook and python version of the tutorial, which can perhaps save time and accelerate your learning*
+
+
+Python
+---------------------------------
+www.practicepython.org/ 
+This is a very nice blog to learn python!
 
 
 A texbook with code
