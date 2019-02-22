@@ -36,7 +36,7 @@ http://karpathy.github.io/2016/05/31/rl/
 
 **Lecture on Reinforcement learning**
 
-http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html
+http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html<br\>
 
 https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
 
