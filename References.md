@@ -30,6 +30,13 @@ A texbook with code
 http://neuralnetworksanddeeplearning.com/
 The textbook uses an example of handwriting recognition
 
+Reinforcement Learning
+--------------------------------------
+http://karpathy.github.io/2016/05/31/rl/
+
+Lecture on Reinforcement learning
+
+*https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ
 
 Papers
 ---------------------------------
