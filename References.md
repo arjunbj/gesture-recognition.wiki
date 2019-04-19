@@ -15,6 +15,8 @@ Pytorch
 
 
 **http://deeplizard.com/learn/video/v5cngxo4mIg
+Recommended!!!!!
+
 ---------------------------------
 1. https://www.youtube.com/watch?v=_H3aw6wkCv0 
 2. https://pytorch.org/tutorials/
