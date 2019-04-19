@@ -12,6 +12,9 @@ https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI
 There is hands-on also. But, they use TensorFlow
 
 Pytorch
+
+
+**http://deeplizard.com/learn/video/v5cngxo4mIg
 ---------------------------------
 1. https://www.youtube.com/watch?v=_H3aw6wkCv0 
 2. https://pytorch.org/tutorials/
